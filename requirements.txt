@@ -1,0 +1,7 @@
+gradio
+kokoro
+soundfile
+numpy
+torch
+ebooklib
+beautifulsoup4
